@@ -1,0 +1,2 @@
+# Master Solar OS initial Vercel release
+This independently deployable preliminary planning release includes public directory, sizing and loan estimates, rectangular roof layout and authenticated assessment/survey/request workflows. It is a compact release, not the complete offline TypeScript codebase. No engineering approval, real supplier listings, 3D, full commercial workflows, or production acceptance are implied. Configure Supabase public URL and publishable key. Keep private keys server-side. Review hosting terms before commercial use.
