@@ -1,0 +1,1 @@
+import './projects.css';export const metadata={title:'Installation & Delivery Centre | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return children}
