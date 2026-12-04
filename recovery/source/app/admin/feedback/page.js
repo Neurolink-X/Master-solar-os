@@ -1,0 +1,1 @@
+import Moderator from '../../review-moderator';export default function Page(){return <Moderator/>}
