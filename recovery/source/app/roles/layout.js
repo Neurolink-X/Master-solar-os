@@ -1,0 +1,1 @@
+export const metadata={title:'Choose your workspace | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return children}
