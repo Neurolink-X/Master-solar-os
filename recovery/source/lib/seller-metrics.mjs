@@ -1,0 +1,1 @@
+export function sellerMetrics(d){const offers=Array.isArray(d?.offers)?d.offers:[];return {approved:offers.filter(o=>o.approved===true).length,pending:offers.filter(o=>o.approved!==true).length,lowStock:offers.filter(o=>Number(o.stock_qty)<Number(o.min_qty)).length}}
