@@ -1,0 +1,1 @@
+import './discover.css';export const metadata={title:'Compare Solar Equipment & Find Installers | Master Solar',description:'Compare manufacturer-documented models and discover verified installation partners by service area.'};export default function Layout({children}){return children}
