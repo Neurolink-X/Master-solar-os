@@ -1,0 +1,1 @@
+import './proposal.css';export const metadata={title:'Project Proposal Builder | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return children}
