@@ -1,0 +1,1 @@
+import './admin.css';import './commerce.css';import AdminNav from './admin-nav';export const metadata={title:'Admin Control Centre | Master Solar',robots:{index:false,follow:false},referrer:'no-referrer'};export default function Layout({children}){return <><AdminNav/>{children}</>}
