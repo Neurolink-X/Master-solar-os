@@ -1,0 +1,1 @@
+export const metadata={title:'Smart Solar Planner | Master Solar',description:'Compare solar system sizes with a location-specific historical energy model and transparent assumptions.'};export default function Layout({children}){return children}
