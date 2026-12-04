@@ -1,0 +1,301 @@
+{
+  "project": "jnzinevnnpeiobuucggc",
+  "count": 42,
+  "status": "metadata_only_not_sql",
+  "migrations": [
+    {
+      "version": "20261203173227",
+      "name": "solar_core_foundation",
+      "statement_count": 1,
+      "bytes": 10056,
+      "sha256": "3346b645b462b32e07aa2ebc14cd419b6b1413ee6cd338f97e2884777700eecf"
+    },
+    {
+      "version": "20261203173251",
+      "name": "preliminary_solar_sizing",
+      "statement_count": 1,
+      "bytes": 2152,
+      "sha256": "a3d150c608510be180bf26a26a425a620cb974e1053a07fa84f00609fd6af558"
+    },
+    {
+      "version": "20261203173403",
+      "name": "customer_properties_and_survey_requests",
+      "statement_count": 1,
+      "bytes": 6321,
+      "sha256": "259112523f649b2c7218954696fda49f84df54178cc310b53deb3aa7f8d77039"
+    },
+    {
+      "version": "20261203174852",
+      "name": "installer_verification_intake",
+      "statement_count": 1,
+      "bytes": 4736,
+      "sha256": "37b91440b766ff4093953b9f069ad723b93d73f89d8f0113001910d778a1fd09"
+    },
+    {
+      "version": "20261203183737",
+      "name": "rfq_dispatch_and_offer_selection",
+      "statement_count": 1,
+      "bytes": 8591,
+      "sha256": "c51931444fe9ae9881bc016b45f8441615e83f115b8d79c4d8a6ee61ca7694a6"
+    },
+    {
+      "version": "20261203185009",
+      "name": "equipment_procurement_inquiries",
+      "statement_count": 1,
+      "bytes": 3378,
+      "sha256": "b94f3b02e8d8f61541303831f489f33c43c6cded23cc8069c34957baa4220920"
+    },
+    {
+      "version": "20261203190024",
+      "name": "admin_control_centre",
+      "statement_count": 1,
+      "bytes": 9463,
+      "sha256": "5d2f28f8045b84711e6e91c01b09918156380241d9da3e10e14323a9afb058fd"
+    },
+    {
+      "version": "20261203194419",
+      "name": "verified_supplier_portal",
+      "statement_count": 1,
+      "bytes": 11965,
+      "sha256": "b340a191feb9fb1c2042b84bc90865bce60193a70448d9e2f884db6e5a0b7468"
+    },
+    {
+      "version": "20261203194922",
+      "name": "atomic_equipment_reservations",
+      "statement_count": 1,
+      "bytes": 10658,
+      "sha256": "c0eda5abdc08a8a13437c681016fcf0bc292df4a0fbde54b288c064270be667d"
+    },
+    {
+      "version": "20261203194940",
+      "name": "equipment_reservation_expiry_scheduler",
+      "statement_count": 1,
+      "bytes": 165,
+      "sha256": "8e14bdad8895e72b8d92ef04df622b103fabd773a7e55ee74323caa6d6544633"
+    },
+    {
+      "version": "20261203195325",
+      "name": "installation_delivery_workflows",
+      "statement_count": 1,
+      "bytes": 13346,
+      "sha256": "090b12ef37932e85f310345c222ea9d5a29964af7ee3fb48931d6e846abce759"
+    },
+    {
+      "version": "20261203195418",
+      "name": "source_backed_waaree_catalog",
+      "statement_count": 1,
+      "bytes": 7001,
+      "sha256": "94921ad483609f2d253b49a130c9821a95aa2365bb077634705fe098c78ab0cf"
+    },
+    {
+      "version": "20261203211838",
+      "name": "manufacturer_catalog_energy_monitoring",
+      "statement_count": 1,
+      "bytes": 4091,
+      "sha256": "4bae923feaae8f6dda76eeca4fbb943bc56fff56244765d98d287b2e4dbd5484"
+    },
+    {
+      "version": "20261203211919",
+      "name": "independent_project_review_and_team_invites",
+      "statement_count": 1,
+      "bytes": 7833,
+      "sha256": "eca8cf5fb1f122fd238e9a983b64c5f2331c54a66d6e425be04d2057fd99733b"
+    },
+    {
+      "version": "20261204023505",
+      "name": "public_appearance_and_content_settings",
+      "statement_count": 1,
+      "bytes": 3981,
+      "sha256": "d252a815de92c4c49bbd30deccb0c0bede365309502a8974cdd0e9daef19cbec"
+    },
+    {
+      "version": "20261204024202",
+      "name": "branding_footer_cms",
+      "statement_count": 1,
+      "bytes": 5542,
+      "sha256": "105d220135e6906d4d298e627221edc1efac3781ec2e6bb9e282507eb2034ec6"
+    },
+    {
+      "version": "20261204025020",
+      "name": "same_origin_media_library",
+      "statement_count": 1,
+      "bytes": 2792,
+      "sha256": "9130fef0713e7cc0c45b8a90d075bf6027935deb2f68e39155e8e6689ff00c9a"
+    },
+    {
+      "version": "20261204032000",
+      "name": "static_high_resolution_media_validation",
+      "statement_count": 1,
+      "bytes": 2766,
+      "sha256": "e27bd805feb0f3f025b2d9ed385f58af90247ec5eb709f5f972af0a1c19323cd"
+    },
+    {
+      "version": "20261204040153",
+      "name": "solar_aftercare_workflows",
+      "statement_count": 1,
+      "bytes": 6890,
+      "sha256": "bff870c7720ee657ca4c9411c83000d3704e107d745dced3411fd98e49c3a832"
+    },
+    {
+      "version": "20261204040451",
+      "name": "installer_crm_and_customer_support",
+      "statement_count": 1,
+      "bytes": 12137,
+      "sha256": "a7d9a24a69b81eec0c14b0729e4785ee405ffcfb76410bbb732df4da8565a37a"
+    },
+    {
+      "version": "20261204040946",
+      "name": "technician_invitation_and_care_preferences",
+      "statement_count": 1,
+      "bytes": 8125,
+      "sha256": "7a3d921d4d320f57348409147a86cec83767ffb60cc99e463a459564a6de6d4f"
+    },
+    {
+      "version": "20261204043412",
+      "name": "navy_solar_brand_and_verified_customer_feedback",
+      "statement_count": 1,
+      "bytes": 4579,
+      "sha256": "bcd992590ab48db1d5a1fafb9ff716d0ec249ac757c4c99e93b4ffb7389f46b7"
+    },
+    {
+      "version": "20261204043437",
+      "name": "feedback_public_aggregate_access",
+      "statement_count": 1,
+      "bytes": 38,
+      "sha256": "183e1fe47693e7b82ccc7eb4957e4ac00fc4a0fbcec45486e24aade3ec1b4467"
+    },
+    {
+      "version": "20261204044649",
+      "name": "support_email_validation_and_default_contact",
+      "statement_count": 1,
+      "bytes": 419,
+      "sha256": "29fd81b28c8f0ad19e41e9d27f4ef82fd1c9608c9151a936575d95caecc641d4"
+    },
+    {
+      "version": "20261204044955",
+      "name": "verified_solar_dealer_feedback",
+      "statement_count": 1,
+      "bytes": 3688,
+      "sha256": "eaf910f500aaf630718abd20e2d8e59e86591cba04bd040c81de03cfa3b13979"
+    },
+    {
+      "version": "20261204052733",
+      "name": "seller_centre_live_metrics_and_enquiry_responses",
+      "statement_count": 1,
+      "bytes": 5325,
+      "sha256": "0d417a3c066b36c34455519c6b52365dc055dcba2b5a3cc008343a1e81e9370c"
+    },
+    {
+      "version": "20261204074158",
+      "name": "customer_booking_and_confirmation",
+      "statement_count": 1,
+      "bytes": 7490,
+      "sha256": "378985c1a1f6f18753cdb2d954f9aacde4b268096103d357d17205fdd1dfc894"
+    },
+    {
+      "version": "20261204074739",
+      "name": "booking_pin_dispatch_and_verified_coverage",
+      "statement_count": 1,
+      "bytes": 13013,
+      "sha256": "40c54808627c45eac1b0e0e14bb90d1600f1ad6f9a3c86951efea96776968fad"
+    },
+    {
+      "version": "20261204074848",
+      "name": "booking_quote_link_and_manual_upi_reconciliation",
+      "statement_count": 1,
+      "bytes": 9957,
+      "sha256": "87621436159f6095a64f35cdb136fdb0780a8455da19b0a796db0d715e8cad36"
+    },
+    {
+      "version": "20261204074922",
+      "name": "dispatch_retry_and_payment_admin_queue",
+      "statement_count": 1,
+      "bytes": 2780,
+      "sha256": "fade544b1c0864d7aa6219217126a9b9552f2f653d37016695d4b42e609d71f7"
+    },
+    {
+      "version": "20261204075746",
+      "name": "verified_upi_beneficiaries_and_order_qr_routing",
+      "statement_count": 1,
+      "bytes": 12929,
+      "sha256": "b36dce7eaa64daff38cbe061d00552c803f18b1550b86497d9eed561244ada8c"
+    },
+    {
+      "version": "20261204080232",
+      "name": "original_platform_qr_image",
+      "statement_count": 1,
+      "bytes": 6183,
+      "sha256": "bbe32b4475667f496ef48c4b9390a48b01f6d5286d81066fe28cdd50a96c5722"
+    },
+    {
+      "version": "20261204080729",
+      "name": "customer_address_snapshots_admin_order_controls",
+      "statement_count": 1,
+      "bytes": 9682,
+      "sha256": "20245908ff5b3623ddf2e694976babf74e689fa0b7413013c90ae37e1f7f5aca"
+    },
+    {
+      "version": "20261204080801",
+      "name": "admin_paginated_commerce_directory",
+      "statement_count": 1,
+      "bytes": 7603,
+      "sha256": "ac6c46726f4079cf82b004d7e3967200b954c5885c21307b3ecf121795084a1f"
+    },
+    {
+      "version": "20261204080924",
+      "name": "restore_buyer_order_read_access",
+      "statement_count": 1,
+      "bytes": 57,
+      "sha256": "63209d9d4a0d3ef29421d5738c3be2efe96c09c720d672b633df922b04bd3ec6"
+    },
+    {
+      "version": "20261204082858",
+      "name": "booking_legacy_address_recovery_and_service_desk",
+      "statement_count": 1,
+      "bytes": 2254,
+      "sha256": "518784762f3b7a1464aecd7197bfb2a42cfd9433fe48fdd64f4b07660e7f94b6"
+    },
+    {
+      "version": "20261204083400",
+      "name": "solar_cleaning_service_type",
+      "statement_count": 1,
+      "bytes": 645,
+      "sha256": "b13196822dec2b77bcf6f4abf5be8b894399af98119156b22b8b98ab211d0a5d"
+    },
+    {
+      "version": "20261204083811",
+      "name": "structured_solar_cleaning_booking",
+      "statement_count": 1,
+      "bytes": 3826,
+      "sha256": "da73abb4aae9220b20caa1f47b6e86fc815cd53d35156cc979990fb2a041a4b7"
+    },
+    {
+      "version": "20261204090004",
+      "name": "review_display_names_with_consent",
+      "statement_count": 1,
+      "bytes": 1973,
+      "sha256": "13121017a5eb9c4e61508b243d42e5f80547fb30e131f90345c3cdf4a3bd11d1"
+    },
+    {
+      "version": "20261204090427",
+      "name": "solar_gateway_monitoring_secure_ingestion",
+      "statement_count": 1,
+      "bytes": 11250,
+      "sha256": "e16fda3ae2aad253084b4dda069fdd78cd790bbcbeebefa1a73a7d1204d41f83"
+    },
+    {
+      "version": "20261204091202",
+      "name": "solar_service_desk_recovery_and_improvements",
+      "statement_count": 1,
+      "bytes": 6778,
+      "sha256": "06a14e0dafe8e52510368d65712ccde72d5b2d48e662eace4918a14ee009b298"
+    },
+    {
+      "version": "20261204091629",
+      "name": "role_onboarding_and_verified_applications",
+      "statement_count": 1,
+      "bytes": 4697,
+      "sha256": "9b3aeba11d6e060920e750322d9b97a0581e7f6a0e57d9a59f4e04a569cd77dd"
+    }
+  ]
+}
