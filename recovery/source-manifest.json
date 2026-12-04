@@ -917,23 +917,10 @@
     {
       "path": "app/role-entry.js",
       "uid": "76734a47e914c919690b59390d1b95ec946d426d"
-    },
-    {
-      "path": "app/monitor-card.js",
-      "uid": "08f33bb7255e8ee2b56dc84c4057a1459e6f113a"
-    },
-    {
-      "path": "app/continuity-card.js",
-      "uid": "035633c9615273598b82f373e96fab582760cbee"
-    },
-    {
-      "path": "app/cleaning-card.js",
-      "uid": "408839057f47c890e95010ae0d3239cc7b8060a8"
-    },
-    {
-      "path": "app/api/health/route.js",
-      "uid": "7fd1c2a92cfdd247b610e340efb231db376ae0f3"
     }
   ],
-  "blocked": []
+  "blocked": [],
+  "not_recovered_count": 204,
+  "status": "PARTIAL_NON_DEPLOYABLE",
+  "notes": "Recovered files stored under recovery/source. Contents are untruncated UTF-8 API responses; byte-level digest comparison and full build not yet performed."
 }

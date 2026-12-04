@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {services} from '../lib/customer-booking.mjs';test('cleaning has its own booking service key',()=>{assert.equal(services.cleaning,'Solar panel cleaning');assert.notEqual(services.cleaning,services.maintenance)});

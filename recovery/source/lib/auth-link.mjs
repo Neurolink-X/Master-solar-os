@@ -1,0 +1,1 @@
+export function parseAuthLink(query){const p=new URLSearchParams(query),token=p.get('token_hash'),type=p.get('type');if(!token||token.length>512||!['email','signup','recovery'].includes(type))return null;return {token_hash:token,type:type==='signup'?'email':type}}
