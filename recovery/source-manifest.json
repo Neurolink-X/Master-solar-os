@@ -917,10 +917,42 @@
     {
       "path": "app/role-entry.js",
       "uid": "76734a47e914c919690b59390d1b95ec946d426d"
+    },
+    {
+      "path": "app/account/layout.js",
+      "uid": "87d4a914c1332ae793e9b2f9ab1c1142c5b3c3eb"
+    },
+    {
+      "path": "app/admin/layout.js",
+      "uid": "9c92227d2094ab7f7d4a6e4f23ed4a01b33283f6"
+    },
+    {
+      "path": "app/admin/dealer-feedback/page.js",
+      "uid": "b97b816c1dedc6ea4ae443ed96b4f95bf8108c54"
+    },
+    {
+      "path": "app/admin/feedback/page.js",
+      "uid": "49d4e2b5d4d79f9d91a0d6545b0759367ee5e2cd"
+    },
+    {
+      "path": "app/assistance/layout.js",
+      "uid": "66f87977eaef66c329e20d27fe48a90f9c7b6ebf"
+    },
+    {
+      "path": "app/cleaning/layout.js",
+      "uid": "13c005185ed21711adb84854f9baac9d72b71298"
+    },
+    {
+      "path": "app/continuity-card.js",
+      "uid": "035633c9615273598b82f373e96fab582760cbee"
+    },
+    {
+      "path": "app/monitor-card.js",
+      "uid": "08f33bb7255e8ee2b56dc84c4057a1459e6f113a"
     }
   ],
   "blocked": [],
-  "not_recovered_count": 204,
+  "not_recovered_count": 196,
   "status": "PARTIAL_NON_DEPLOYABLE",
   "notes": "Recovered files stored under recovery/source. Contents are untruncated UTF-8 API responses; byte-level digest comparison and full build not yet performed."
 }
