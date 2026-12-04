@@ -1,0 +1,1 @@
+import '../operations.css';export const metadata={title:'Installer operations & CRM | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return children}
