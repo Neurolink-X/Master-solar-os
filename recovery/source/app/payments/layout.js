@@ -1,0 +1,1 @@
+import './upi.css';export const metadata={title:'Equipment payment records | Master Solar',robots:{index:false,follow:false},referrer:'no-referrer'};export default function Layout({children}){return children}
