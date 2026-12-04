@@ -1,0 +1,1 @@
+import '../operations.css';import CustomerContact from '../customer-contact';export const metadata={title:'Customer support | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return <>{children}<CustomerContact/></>}

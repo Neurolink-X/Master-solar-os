@@ -1,0 +1,1 @@
+import './customer.css';import Connections from './connections';export const metadata={title:'Book solar services & track orders | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return <>{children}<div className="customer-shell customer-connections"><Connections/></div></>}

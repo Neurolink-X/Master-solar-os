@@ -1,0 +1,1 @@
+export const metadata={title:'Independent Engineering Reviews | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return children}

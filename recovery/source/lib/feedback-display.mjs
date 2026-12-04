@@ -1,0 +1,1 @@
+export function actualRatings(summary){return !!(summary&&Number.isInteger(summary.count)&&summary.count>0&&typeof summary.average==='number'&&Number.isFinite(summary.average)&&summary.average>=1&&summary.average<=5)}

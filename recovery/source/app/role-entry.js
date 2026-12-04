@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function RoleEntry(){return <section className="card role-entry"><h2>Choose your workspace</h2><p>Customers, sellers, installation partners and invited technicians use one verified account. View application progress and assigned access.</p><Link className="sun-primary" href="/roles">My roles & registration →</Link></section>}

@@ -1,0 +1,1 @@
+import './studio.css';export const metadata={title:'Solar Design Studio | Master Solar',description:'Interactive roof measurements, obstacle-aware panel placement and synchronized schematic 3D previews.'};export default function Layout({children}){return children}

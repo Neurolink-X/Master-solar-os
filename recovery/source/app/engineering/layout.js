@@ -1,0 +1,1 @@
+import './engineering.css';export const metadata={title:'Electrical screening and proposal | Master Solar'};export default function Layout({children}){return children}

@@ -1,0 +1,1 @@
+export const metadata={title:'Become a solar installation partner | Master Solar',description:'Apply for manual verification and join the independent Master Solar installation network.'};export default function Layout({children}){return children}

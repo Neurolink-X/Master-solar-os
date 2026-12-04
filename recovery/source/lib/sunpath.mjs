@@ -1,0 +1,6 @@
+export function sunPosition(lat,lon,day,minute){
+ if(!Number.isFinite(lat)||lat< -66||lat>66||!Number.isFinite(lon)||Math.abs(lon)>180||!Number.isInteger(day)||day<1||day>366||!Number.isFinite(minute)||minute<0||minute>1440)throw Error('Invalid solar inputs');
+ const r=Math.PI/180,g=2*Math.PI/365*(day-1+(minute/60-12)/24),eq=229.18*(.000075+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g)),dec=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g),h=((minute+eq+4*lon-330)/4-180)*r,L=lat*r;
+ const up=Math.sin(L)*Math.sin(dec)+Math.cos(L)*Math.cos(dec)*Math.cos(h),east=-Math.cos(dec)*Math.sin(h),north=Math.cos(L)*Math.sin(dec)-Math.sin(L)*Math.cos(dec)*Math.cos(h);return {elevation:Math.asin(Math.max(-1,Math.min(1,up)))/r,azimuth:(Math.atan2(east,north)/r+360)%360,east,north,up};
+}
+export function shadeGeometry(sun,obstacle){if(!sun||sun.up<=.01)return null;return {dx:-sun.east/sun.up*obstacle.height,dy:sun.north/sun.up*obstacle.height};}

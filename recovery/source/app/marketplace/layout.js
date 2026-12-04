@@ -1,0 +1,1 @@
+import './market.css';export const metadata={title:'Solar Equipment Marketplace | Master Solar',description:'Discover verified solar equipment, compare specifications and submit procurement enquiries to suppliers.'};export default function Layout({children}){return children}

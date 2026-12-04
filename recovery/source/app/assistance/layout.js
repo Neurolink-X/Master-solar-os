@@ -1,0 +1,1 @@
+export const metadata={title:'Solar assistance & independent planning | Master Solar',description:'Use solar planning tools and contact our service team even if online records are temporarily unavailable.'};export default function Layout({children}){return children}

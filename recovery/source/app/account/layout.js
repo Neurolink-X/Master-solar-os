@@ -1,0 +1,1 @@
+import RoleEntry from '../role-entry';export const metadata={title:'Sign in & account | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return <>{children}<RoleEntry/></>}

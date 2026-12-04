@@ -1,0 +1,1 @@
+import ReviewForm from '../review-form';export default function Page(){return <ReviewForm/>}

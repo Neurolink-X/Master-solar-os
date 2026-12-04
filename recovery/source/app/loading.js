@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="customer-loading" role="status" aria-live="polite"><h2>Loading your solar workspace…</h2><p>Your requested page is opening.</p></main>}

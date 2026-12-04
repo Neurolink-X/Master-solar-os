@@ -1,0 +1,509 @@
+{
+  "deployment": "dpl_5QLDKd5PJ2VB3Yj4sXr6SnJFhruP",
+  "expected": 216,
+  "present": 93,
+  "newly_recovered": 2,
+  "missing": 123,
+  "complete": false,
+  "source_files_newly_verified": [
+    "app/workspace/page.js",
+    "app/feedback/page.js"
+  ],
+  "blocker": "Large file content responses explicitly truncate original bytes. Earlier source ZIPs not available in current file access.",
+  "copy_utility": "recovery/import-exact-source.mjs",
+  "copy_utility_tests": "Node 22 synthetic 216-file fixture: check, copy, idempotent copy, and existing-file conflict rejection passed. Not tested with complete original source.",
+  "missing_files": [
+    {
+      "path": "app/account-tools.js",
+      "vercel_file_id": "ebb01d1839241bc9da5f7c8865d8610ac823578f"
+    },
+    {
+      "path": "app/account.css",
+      "vercel_file_id": "d0a3665d64b2c88c0ab2470d251304557ffa10d0"
+    },
+    {
+      "path": "app/account/page.js",
+      "vercel_file_id": "c0841938bea655acc38d7999b9f491edf0c2ed30"
+    },
+    {
+      "path": "app/admin/admin.css",
+      "vercel_file_id": "f5d48e0209625f0473f4d4257bad4699b1e10376"
+    },
+    {
+      "path": "app/admin/bookings/page.js",
+      "vercel_file_id": "e14bf127d530ae3c0ee7c55b1c2343c6a37ff794"
+    },
+    {
+      "path": "app/admin/branding/page.js",
+      "vercel_file_id": "89de2c7f8d67eb902dd7118eca2083eecfc861bf"
+    },
+    {
+      "path": "app/admin/commerce.css",
+      "vercel_file_id": "20ede0a412b0dcc62adc2737e460811f05c9aa62"
+    },
+    {
+      "path": "app/admin/commerce/page.js",
+      "vercel_file_id": "e2756b3ba07fc192db74217192d227d9a6d19e34"
+    },
+    {
+      "path": "app/admin/media/page.js",
+      "vercel_file_id": "8ebb6194d9248acce8bb6c525a8add16a8191bcb"
+    },
+    {
+      "path": "app/admin/page.js",
+      "vercel_file_id": "8f4f9330ff45e84664cf47c2dce6651d6570a6b5"
+    },
+    {
+      "path": "app/admin/roles/page.js",
+      "vercel_file_id": "041585b46ce3f9c62a1715050475c3de10536970"
+    },
+    {
+      "path": "app/admin/service-desk/page.js",
+      "vercel_file_id": "2292799c6f5d8d99aef0b876fa8a6fcfa2b525dc"
+    },
+    {
+      "path": "app/admin/theme/page.js",
+      "vercel_file_id": "7fdd6bf916b952c16eab8c633dc9f96572fa6c31"
+    },
+    {
+      "path": "app/api/media/[slot]/route.js",
+      "vercel_file_id": "23ecffd86ff8b1ce547ed9fa56e14380b73ceaa4"
+    },
+    {
+      "path": "app/api/telemetry/route.js",
+      "vercel_file_id": "1a1311c3ba5cd8f28e95822920f908d328b06900"
+    },
+    {
+      "path": "app/appearance.js",
+      "vercel_file_id": "32efb4d946f8b7079db8068dfc776cec4f5c7271"
+    },
+    {
+      "path": "app/assistance/page.js",
+      "vercel_file_id": "004e9cfdaea9aa7287fd95996c4d9b8436c13964"
+    },
+    {
+      "path": "app/auth/confirm/page.js",
+      "vercel_file_id": "b53118ab4afab7daf7728c35a960ef16e7669f6d"
+    },
+    {
+      "path": "app/branding.css",
+      "vercel_file_id": "c5fa81060c90aeb68b0a2a9ddc70095dc81fa43d"
+    },
+    {
+      "path": "app/branding.js",
+      "vercel_file_id": "140aca5b495c78c4ea4054dfc16e3d847a919764"
+    },
+    {
+      "path": "app/business-session.js",
+      "vercel_file_id": "5c722c8bd4d44802c81579dfcca1cc955b420dba"
+    },
+    {
+      "path": "app/care/page.js",
+      "vercel_file_id": "172ee5b160b041ceca5f590b8a2d3033ebf6b291"
+    },
+    {
+      "path": "app/checkout/address.js",
+      "vercel_file_id": "ca336da5d05f515ff0637821cb81f0ab64aab52f"
+    },
+    {
+      "path": "app/checkout/checkout.css",
+      "vercel_file_id": "6ecb4b257ab41d67bbfd5360b7604febb869af77"
+    },
+    {
+      "path": "app/checkout/delivery-records.js",
+      "vercel_file_id": "70f25c9cdcb12395acaebeaa5381d701d698ebf7"
+    },
+    {
+      "path": "app/checkout/page.js",
+      "vercel_file_id": "2e5025ca2e37e2ddf9e1e44700b54ff55c2aba58"
+    },
+    {
+      "path": "app/cleaning.css",
+      "vercel_file_id": "151d65aafe61d2ecff0973ef46f41f77f18eb807"
+    },
+    {
+      "path": "app/cleaning/page.js",
+      "vercel_file_id": "dc33ea5a7dc2847851c1cc3955281eb804d10533"
+    },
+    {
+      "path": "app/compact-experience.css",
+      "vercel_file_id": "e6ac622d24f8a6d4fb05c44498f3b90731e085a0"
+    },
+    {
+      "path": "app/continuity.css",
+      "vercel_file_id": "2d8b9e9fbe4f03e0d92e478233d989d6b61ed7cb"
+    },
+    {
+      "path": "app/customer-actions.js",
+      "vercel_file_id": "bdf6c88044280e57a4a721e840ccb1d32f9635d9"
+    },
+    {
+      "path": "app/customer-experience.css",
+      "vercel_file_id": "cd70fbcbd75fad5e5a934e605c1828ee0f13ee2e"
+    },
+    {
+      "path": "app/customer/availability.js",
+      "vercel_file_id": "06c3aaca3d383dca219e8466bdbcd9c04bd9572e"
+    },
+    {
+      "path": "app/customer/booking-screen.js",
+      "vercel_file_id": "ed1e0a378af4ca6079c026ad4546a23053842e8e"
+    },
+    {
+      "path": "app/customer/cleaning-fields.js",
+      "vercel_file_id": "d1f9852e874ee39450b3ce8cedc7183665250d7b"
+    },
+    {
+      "path": "app/customer/connections.js",
+      "vercel_file_id": "c5749d6112b49f6b250b7397bbffa4b23b8ffb31"
+    },
+    {
+      "path": "app/customer/customer.css",
+      "vercel_file_id": "976e171787b9580f46b972b25564a28f5f6b886f"
+    },
+    {
+      "path": "app/customer/page.js",
+      "vercel_file_id": "ec955db61060da422426d882f5755f51c3bae800"
+    },
+    {
+      "path": "app/design-system.css",
+      "vercel_file_id": "d79835385674094455884101d031db070e3462af"
+    },
+    {
+      "path": "app/discover/discover.css",
+      "vercel_file_id": "9cd4460ef886d9c9f6b54b6034de08959d62f4af"
+    },
+    {
+      "path": "app/discover/page.js",
+      "vercel_file_id": "dc436b425057082afe5855dc7c751efa10e07ba3"
+    },
+    {
+      "path": "app/dispatch/page.js",
+      "vercel_file_id": "4e4b2f3e4fa0cecb2e125662a9a580e946c418de"
+    },
+    {
+      "path": "app/energy/live/page.js",
+      "vercel_file_id": "b74e2b4b43118646449deb6de4231c3ffd3ec3f0"
+    },
+    {
+      "path": "app/energy/monitoring.css",
+      "vercel_file_id": "d55eecbebc1fcdc364b0dc3ac404f59197f269f8"
+    },
+    {
+      "path": "app/energy/page.js",
+      "vercel_file_id": "d53605035287c84dce44972b2f57905f0b4a1a59"
+    },
+    {
+      "path": "app/engineering/engineering.css",
+      "vercel_file_id": "c22e56a4f94ee1763e16aafa7b2846c04515b2de"
+    },
+    {
+      "path": "app/engineering/page.js",
+      "vercel_file_id": "cd2967abac22d06957e7f92f3e2e0d123f6f05eb"
+    },
+    {
+      "path": "app/feedback-summary.js",
+      "vercel_file_id": "ce870de8139078b4b0db2f139eb131bed956be5f"
+    },
+    {
+      "path": "app/home.css",
+      "vercel_file_id": "0e2e872b779d7d027e1b994a50ded1cf8bf6b861"
+    },
+    {
+      "path": "app/install-app.js",
+      "vercel_file_id": "4e064ec1c476686648521973c1dc791704c8fcf3"
+    },
+    {
+      "path": "app/layout.js",
+      "vercel_file_id": "4c32118687aa4cc191f2c6940e3590b4e86b0df7"
+    },
+    {
+      "path": "app/legacy.js",
+      "vercel_file_id": "8ee1813af7f1ba2c4725ee418db97d073860ac3c"
+    },
+    {
+      "path": "app/maintenance/maintenance.css",
+      "vercel_file_id": "b63790a9db7cc91a42d03f456dfd0c41d382431f"
+    },
+    {
+      "path": "app/maintenance/page.js",
+      "vercel_file_id": "2004272e4597e0a8ab98de0632e77a0d407eaad7"
+    },
+    {
+      "path": "app/marketing.css",
+      "vercel_file_id": "aa94f0a674d4a64e8df6d2b2d2a612a8c4b22204"
+    },
+    {
+      "path": "app/marketplace/market.css",
+      "vercel_file_id": "536ea78c3a3e0fd2d231075566325c285081f7d6"
+    },
+    {
+      "path": "app/marketplace/page.js",
+      "vercel_file_id": "f87ecc7d9971405da7e4b8e9d6b351291e41aff1"
+    },
+    {
+      "path": "app/neo-v2.css",
+      "vercel_file_id": "d615c53cf7cb365e3851ae7c2580f93e9865a13f"
+    },
+    {
+      "path": "app/network.css",
+      "vercel_file_id": "21a712069784e79d5dbd56f2629b59cb469d5cdd"
+    },
+    {
+      "path": "app/neumorphism.css",
+      "vercel_file_id": "13c347debf76853e41233e3b5be6781970b60740"
+    },
+    {
+      "path": "app/operations.css",
+      "vercel_file_id": "e6bc7ed0390d937400a87883056f93992ff97608"
+    },
+    {
+      "path": "app/operations/page.js",
+      "vercel_file_id": "dbead0c0373f6226b2a9c3f4ff63ae490dd2bc1d"
+    },
+    {
+      "path": "app/page.js",
+      "vercel_file_id": "3c97b88fb410fa47715828e01818539bed9b2f9c"
+    },
+    {
+      "path": "app/partner.css",
+      "vercel_file_id": "d077b75da02b83f29017c83f1825217172b6ea37"
+    },
+    {
+      "path": "app/partners/page.js",
+      "vercel_file_id": "3f239cda4c36460e798388fac6c6f24341a6e54b"
+    },
+    {
+      "path": "app/payments/buyer.js",
+      "vercel_file_id": "38835ed654a7ba1480d5c6ed5a349e6639e61618"
+    },
+    {
+      "path": "app/payments/page.js",
+      "vercel_file_id": "f788e37ebdff2b60cc76bf5ba328c48cdf284c80"
+    },
+    {
+      "path": "app/payments/settings/page.js",
+      "vercel_file_id": "8effc1dc5f9302ffd045968b514a0683cb05594f"
+    },
+    {
+      "path": "app/payments/upi.css",
+      "vercel_file_id": "c3a0963484c4071bd648535512c226995a930188"
+    },
+    {
+      "path": "app/planner.css",
+      "vercel_file_id": "9c619bcbca5c5a673b40e26515a484da59ac9310"
+    },
+    {
+      "path": "app/premium-ui.css",
+      "vercel_file_id": "31b16393b4026a216dd326e9d4affaa107ba4a74"
+    },
+    {
+      "path": "app/projects/page.js",
+      "vercel_file_id": "0d21171e683aae05c9befcd7e9ed5304683cf409"
+    },
+    {
+      "path": "app/projects/projects.css",
+      "vercel_file_id": "362aae1a65d8ffbe97fd31be8adf637e6ee46de2"
+    },
+    {
+      "path": "app/proposals/page.js",
+      "vercel_file_id": "fdc25a3ac17d90a983c9ec398af649048ab59f04"
+    },
+    {
+      "path": "app/proposals/proposal.css",
+      "vercel_file_id": "89b66e42df8bdae58a6d1b3034cb73c6d0adb2cf"
+    },
+    {
+      "path": "app/public-footer.js",
+      "vercel_file_id": "d77b29c689aa5222df75d15655acc1532c867706"
+    },
+    {
+      "path": "app/public-shell.css",
+      "vercel_file_id": "29d074e1cb3ba1ed13205649a73b5394bf73a976"
+    },
+    {
+      "path": "app/quotes/page.js",
+      "vercel_file_id": "4a7b5e596d882db00a329e02b0603946af71f00d"
+    },
+    {
+      "path": "app/release.css",
+      "vercel_file_id": "73444c0c119762b9ce7a78f88ed13e471a9ab90a"
+    },
+    {
+      "path": "app/review-form.js",
+      "vercel_file_id": "aa7ae85129910493e63618f1a8389b19bf850da4"
+    },
+    {
+      "path": "app/review-moderator.js",
+      "vercel_file_id": "f16232355affacf005dfb4eeab462dd901128e72"
+    },
+    {
+      "path": "app/reviews/page.js",
+      "vercel_file_id": "cea4f0b9d459b4087639117454cfa0f637e105db"
+    },
+    {
+      "path": "app/roles.css",
+      "vercel_file_id": "ddb9364bf94f5b08a02cc9495e9299c4615007e5"
+    },
+    {
+      "path": "app/roles/page.js",
+      "vercel_file_id": "b4f2654581dc5cb7b2bf5b36871291c78d7da0f0"
+    },
+    {
+      "path": "app/route-guide.js",
+      "vercel_file_id": "2e884c01dd15dacaac83c4912020a3c1e875fa16"
+    },
+    {
+      "path": "app/seller/page.js",
+      "vercel_file_id": "8e07202b6996f3e4fe80558d9e6e849da7b02f87"
+    },
+    {
+      "path": "app/solar-brand.css",
+      "vercel_file_id": "5b74192b4ac638344b03b6e9b6c4beaa0feda26d"
+    },
+    {
+      "path": "app/start/page.js",
+      "vercel_file_id": "45161d893faf1876f670b4870db8b948f5fba2ce"
+    },
+    {
+      "path": "app/start/smart.css",
+      "vercel_file_id": "8bffdb4fbba9f2f3c07eca5879aaf958ad269a3b"
+    },
+    {
+      "path": "app/studio/page.js",
+      "vercel_file_id": "934ee6fdfae2f65d6884aee17620c6c1dff54f2e"
+    },
+    {
+      "path": "app/studio/preview.js",
+      "vercel_file_id": "941be8e0295ea141e34d6319c057b8d760dadd65"
+    },
+    {
+      "path": "app/studio/studio.css",
+      "vercel_file_id": "af943334c92040bd78306aeb86ea61409c39fe37"
+    },
+    {
+      "path": "app/style.css",
+      "vercel_file_id": "9b19cd33b7197db337bed4af5a6a7693937d14dc"
+    },
+    {
+      "path": "app/sunpath/page.js",
+      "vercel_file_id": "00d5272c8ead0aac3c40bcd7c6bd07b11142756e"
+    },
+    {
+      "path": "app/suppliers/page.js",
+      "vercel_file_id": "bcc7aefb1b0660acdb754d3ce8806ab8279dacca"
+    },
+    {
+      "path": "app/suppliers/suppliers.css",
+      "vercel_file_id": "6a2df83ba1912428796a64d02990b8029a6e2bd2"
+    },
+    {
+      "path": "app/support/page.js",
+      "vercel_file_id": "ad2e41e5f537efd1705fe9d8ad4daf268027e2ef"
+    },
+    {
+      "path": "app/team/page.js",
+      "vercel_file_id": "f446e7761fbc21a233f30442244a55035f39b086"
+    },
+    {
+      "path": "app/typography.css",
+      "vercel_file_id": "ecea1bbc4e39efe6fa733138ab27cd1663e532bb"
+    },
+    {
+      "path": "assets/cleaning-v2.part0",
+      "vercel_file_id": "9b7df600c81f06fbaacdd3dc6133ad3765ccf424"
+    },
+    {
+      "path": "assets/cleaning-v2.part1",
+      "vercel_file_id": "a61cb60d151908cf99757192c59d9c190202ef5f"
+    },
+    {
+      "path": "assets/cleaning-v2.part2",
+      "vercel_file_id": "7c6bf83c332d9014aa458b3c3a0c6c7ae8bf6478"
+    },
+    {
+      "path": "lib/care-diagnostics.mjs",
+      "vercel_file_id": "bfb325acc754a65d4cf2cb79aae13570b6c38a08"
+    },
+    {
+      "path": "lib/catalog-snapshot.json",
+      "vercel_file_id": "c6e24ff72deb6726512d6be5aef1d8df3c24df9c"
+    },
+    {
+      "path": "lib/continuity.mjs",
+      "vercel_file_id": "4f6cdc4d33aa91c3b34374cbc4a26426858abe98"
+    },
+    {
+      "path": "lib/forecast.js",
+      "vercel_file_id": "aa2d8ca886a8b0636725cd3b8a09ffb429bdfaf5"
+    },
+    {
+      "path": "lib/proposal.mjs",
+      "vercel_file_id": "eab481afc6e91e85952709137acbe55828cb58c0"
+    },
+    {
+      "path": "lib/smart-calculator.mjs",
+      "vercel_file_id": "347608b6d903a1810636500baf8583b83b885eb6"
+    },
+    {
+      "path": "lib/studio.mjs",
+      "vercel_file_id": "5a09bc80715e954cfc4c34f8556cb14e4ef92397"
+    },
+    {
+      "path": "package.json",
+      "vercel_file_id": "9b3ed36db195b3cd850b716d60e885b25ef21ae6"
+    },
+    {
+      "path": "public/images/commercial.webp",
+      "vercel_file_id": "3aeec2d593abd05816cfc4d38e45f4c074d1540f"
+    },
+    {
+      "path": "public/images/installation.webp",
+      "vercel_file_id": "14c79c552b800b967820e3cac54fe523c3fdff43"
+    },
+    {
+      "path": "public/images/residential.webp",
+      "vercel_file_id": "f557ff32f6d40852e2a3692c43da97971980dcba"
+    },
+    {
+      "path": "public/images/solar-cleaning.webp",
+      "vercel_file_id": "743c3b5a207999369777b388991f2d24d0faa4e2"
+    },
+    {
+      "path": "public/solar-roof.svg",
+      "vercel_file_id": "63c82b68d841bd8dc092346dbae227ce6b7b0a84"
+    },
+    {
+      "path": "scripts/admin-entry.mjs",
+      "vercel_file_id": "8a216de1d9065c31c9754fdf6c1b4403c6c7d694"
+    },
+    {
+      "path": "scripts/cleaning-entry.mjs",
+      "vercel_file_id": "5d3a614d2eaa795c3c1d0fa9bde0c60d492a79f5"
+    },
+    {
+      "path": "scripts/continuity-entry.mjs",
+      "vercel_file_id": "5f7c9c4565b3a741c03e60d29e7b9f6b5adb811a"
+    },
+    {
+      "path": "scripts/monitor-entry.mjs",
+      "vercel_file_id": "fca9110048171bd78f00eade33ba21b8d9fd0a04"
+    },
+    {
+      "path": "scripts/network-entry.mjs",
+      "vercel_file_id": "3e2d992c7e3cc48fc7f1d0433ff0c85eaf079903"
+    },
+    {
+      "path": "scripts/premium-refresh.mjs",
+      "vercel_file_id": "dc04b9fba69f1d1bdeaa93d976fad471e4c929c5"
+    },
+    {
+      "path": "scripts/regression.test.mjs",
+      "vercel_file_id": "bc80c8ac6094a3af0e07be97ca6dd268436a40df"
+    },
+    {
+      "path": "scripts/service-desk.mjs",
+      "vercel_file_id": "fc052974a434a1407560103230494e272fabc09a"
+    }
+  ]
+}

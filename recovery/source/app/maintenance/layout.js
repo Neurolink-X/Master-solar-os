@@ -1,0 +1,1 @@
+import './maintenance.css';import CleaningCard from '../cleaning-card';export const metadata={title:'Maintenance & Warranty | Master Solar',robots:{index:false,follow:false}};export default function Layout({children}){return <><div className="customer-shell customer-connections"><CleaningCard/></div>{children}</>}

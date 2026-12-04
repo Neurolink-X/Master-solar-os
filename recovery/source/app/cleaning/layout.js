@@ -1,0 +1,1 @@
+export const metadata={title:'Solar Panel Cleaning Services | Master Solar',description:'Request solar panel cleaning for residential, commercial and industrial systems. Choose your service frequency and track your booking.',openGraph:{title:'Solar Panel Cleaning | Master Solar',images:['/images/solar-cleaning.webp']}};export default function Layout({children}){return children}

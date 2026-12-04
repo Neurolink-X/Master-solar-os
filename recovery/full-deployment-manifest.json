@@ -1,0 +1,1853 @@
+{
+  "deployment": "dpl_5QLDKd5PJ2VB3Yj4sXr6SnJFhruP",
+  "teamId": "team_jjcuOvfhQsFSt1A9xTbVlETm",
+  "expected": 412,
+  "source": 216,
+  "build": 196,
+  "files": [
+    {
+      "path": "src/README.md",
+      "uid": "e7fa6ded1926c9ceec54520f64ce0ff97c0914fc"
+    },
+    {
+      "path": "src/app/account-tools.js",
+      "uid": "ebb01d1839241bc9da5f7c8865d8610ac823578f"
+    },
+    {
+      "path": "src/app/account.css",
+      "uid": "d0a3665d64b2c88c0ab2470d251304557ffa10d0"
+    },
+    {
+      "path": "src/app/account/layout.js",
+      "uid": "87d4a914c1332ae793e9b2f9ab1c1142c5b3c3eb"
+    },
+    {
+      "path": "src/app/account/page.js",
+      "uid": "c0841938bea655acc38d7999b9f491edf0c2ed30"
+    },
+    {
+      "path": "src/app/admin/admin-nav.js",
+      "uid": "a47a9504a624af91930a9b16af9ee6f7ba4e6108"
+    },
+    {
+      "path": "src/app/admin/admin.css",
+      "uid": "f5d48e0209625f0473f4d4257bad4699b1e10376"
+    },
+    {
+      "path": "src/app/admin/bookings/page.js",
+      "uid": "e14bf127d530ae3c0ee7c55b1c2343c6a37ff794"
+    },
+    {
+      "path": "src/app/admin/branding/page.js",
+      "uid": "89de2c7f8d67eb902dd7118eca2083eecfc861bf"
+    },
+    {
+      "path": "src/app/admin/commerce.css",
+      "uid": "20ede0a412b0dcc62adc2737e460811f05c9aa62"
+    },
+    {
+      "path": "src/app/admin/commerce/page.js",
+      "uid": "e2756b3ba07fc192db74217192d227d9a6d19e34"
+    },
+    {
+      "path": "src/app/admin/dealer-feedback/page.js",
+      "uid": "b97b816c1dedc6ea4ae443ed96b4f95bf8108c54"
+    },
+    {
+      "path": "src/app/admin/feedback/page.js",
+      "uid": "49d4e2b5d4d79f9d91a0d6545b0759367ee5e2cd"
+    },
+    {
+      "path": "src/app/admin/layout.js",
+      "uid": "9c92227d2094ab7f7d4a6e4f23ed4a01b33283f6"
+    },
+    {
+      "path": "src/app/admin/media/page.js",
+      "uid": "8ebb6194d9248acce8bb6c525a8add16a8191bcb"
+    },
+    {
+      "path": "src/app/admin/page.js",
+      "uid": "8f4f9330ff45e84664cf47c2dce6651d6570a6b5"
+    },
+    {
+      "path": "src/app/admin/roles/page.js",
+      "uid": "041585b46ce3f9c62a1715050475c3de10536970"
+    },
+    {
+      "path": "src/app/admin/service-desk/page.js",
+      "uid": "2292799c6f5d8d99aef0b876fa8a6fcfa2b525dc"
+    },
+    {
+      "path": "src/app/admin/theme/page.js",
+      "uid": "7fdd6bf916b952c16eab8c633dc9f96572fa6c31"
+    },
+    {
+      "path": "src/app/api/generation/route.js",
+      "uid": "4f11a4484ec1351e75bff18222a77a9a77a5bc0e"
+    },
+    {
+      "path": "src/app/api/health/route.js",
+      "uid": "7fd1c2a92cfdd247b610e340efb231db376ae0f3"
+    },
+    {
+      "path": "src/app/api/media/[slot]/route.js",
+      "uid": "23ecffd86ff8b1ce547ed9fa56e14380b73ceaa4"
+    },
+    {
+      "path": "src/app/api/telemetry/route.js",
+      "uid": "1a1311c3ba5cd8f28e95822920f908d328b06900"
+    },
+    {
+      "path": "src/app/appearance.js",
+      "uid": "32efb4d946f8b7079db8068dfc776cec4f5c7271"
+    },
+    {
+      "path": "src/app/assistance/layout.js",
+      "uid": "66f87977eaef66c329e20d27fe48a90f9c7b6ebf"
+    },
+    {
+      "path": "src/app/assistance/page.js",
+      "uid": "004e9cfdaea9aa7287fd95996c4d9b8436c13964"
+    },
+    {
+      "path": "src/app/auth/confirm/layout.js",
+      "uid": "08846a467c468a343c55a047b5460c65ae14de7f"
+    },
+    {
+      "path": "src/app/auth/confirm/page.js",
+      "uid": "b53118ab4afab7daf7728c35a960ef16e7669f6d"
+    },
+    {
+      "path": "src/app/branding.css",
+      "uid": "c5fa81060c90aeb68b0a2a9ddc70095dc81fa43d"
+    },
+    {
+      "path": "src/app/branding.js",
+      "uid": "140aca5b495c78c4ea4054dfc16e3d847a919764"
+    },
+    {
+      "path": "src/app/business-session.js",
+      "uid": "5c722c8bd4d44802c81579dfcca1cc955b420dba"
+    },
+    {
+      "path": "src/app/care/layout.js",
+      "uid": "06209be61e6d5a53e613037ddfb9b42e16bc9b65"
+    },
+    {
+      "path": "src/app/care/page.js",
+      "uid": "172ee5b160b041ceca5f590b8a2d3033ebf6b291"
+    },
+    {
+      "path": "src/app/checkout/address.js",
+      "uid": "ca336da5d05f515ff0637821cb81f0ab64aab52f"
+    },
+    {
+      "path": "src/app/checkout/checkout.css",
+      "uid": "6ecb4b257ab41d67bbfd5360b7604febb869af77"
+    },
+    {
+      "path": "src/app/checkout/delivery-records.js",
+      "uid": "70f25c9cdcb12395acaebeaa5381d701d698ebf7"
+    },
+    {
+      "path": "src/app/checkout/layout.js",
+      "uid": "e0c84326d652d2b6aeca1fa2e216aea5f870e6bf"
+    },
+    {
+      "path": "src/app/checkout/page.js",
+      "uid": "2e5025ca2e37e2ddf9e1e44700b54ff55c2aba58"
+    },
+    {
+      "path": "src/app/cleaning-card.js",
+      "uid": "408839057f47c890e95010ae0d3239cc7b8060a8"
+    },
+    {
+      "path": "src/app/cleaning.css",
+      "uid": "151d65aafe61d2ecff0973ef46f41f77f18eb807"
+    },
+    {
+      "path": "src/app/cleaning/layout.js",
+      "uid": "13c005185ed21711adb84854f9baac9d72b71298"
+    },
+    {
+      "path": "src/app/cleaning/page.js",
+      "uid": "dc33ea5a7dc2847851c1cc3955281eb804d10533"
+    },
+    {
+      "path": "src/app/compact-experience.css",
+      "uid": "e6ac622d24f8a6d4fb05c44498f3b90731e085a0"
+    },
+    {
+      "path": "src/app/continuity-card.js",
+      "uid": "035633c9615273598b82f373e96fab582760cbee"
+    },
+    {
+      "path": "src/app/continuity-status.js",
+      "uid": "0aa78abb23db5019fd20bcc64beeb66f85af78ad"
+    },
+    {
+      "path": "src/app/continuity.css",
+      "uid": "2d8b9e9fbe4f03e0d92e478233d989d6b61ed7cb"
+    },
+    {
+      "path": "src/app/credits/page.js",
+      "uid": "2e98f0f5481d3265d47b6fc5619c6a94e42ca05e"
+    },
+    {
+      "path": "src/app/customer-actions.js",
+      "uid": "bdf6c88044280e57a4a721e840ccb1d32f9635d9"
+    },
+    {
+      "path": "src/app/customer-contact.js",
+      "uid": "36e6e38d266cd289b7bf3ec03f06fc1e6e44c140"
+    },
+    {
+      "path": "src/app/customer-experience.css",
+      "uid": "cd70fbcbd75fad5e5a934e605c1828ee0f13ee2e"
+    },
+    {
+      "path": "src/app/customer/availability.js",
+      "uid": "06c3aaca3d383dca219e8466bdbcd9c04bd9572e"
+    },
+    {
+      "path": "src/app/customer/booking-screen.js",
+      "uid": "ed1e0a378af4ca6079c026ad4546a23053842e8e"
+    },
+    {
+      "path": "src/app/customer/cleaning-fields.js",
+      "uid": "d1f9852e874ee39450b3ce8cedc7183665250d7b"
+    },
+    {
+      "path": "src/app/customer/connections.js",
+      "uid": "c5749d6112b49f6b250b7397bbffa4b23b8ffb31"
+    },
+    {
+      "path": "src/app/customer/customer.css",
+      "uid": "976e171787b9580f46b972b25564a28f5f6b886f"
+    },
+    {
+      "path": "src/app/customer/layout.js",
+      "uid": "88dce96ca0bca5104f8596949bf30644c8ae1764"
+    },
+    {
+      "path": "src/app/customer/page.js",
+      "uid": "ec955db61060da422426d882f5755f51c3bae800"
+    },
+    {
+      "path": "src/app/dealer-feedback/page.js",
+      "uid": "f8ab3c053693f9076e9165a9df43df499beaa432"
+    },
+    {
+      "path": "src/app/design-system.css",
+      "uid": "d79835385674094455884101d031db070e3462af"
+    },
+    {
+      "path": "src/app/discover/discover.css",
+      "uid": "9cd4460ef886d9c9f6b54b6034de08959d62f4af"
+    },
+    {
+      "path": "src/app/discover/layout.js",
+      "uid": "86ceaec5acacb86546b21b4690523e578d678479"
+    },
+    {
+      "path": "src/app/discover/page.js",
+      "uid": "dc436b425057082afe5855dc7c751efa10e07ba3"
+    },
+    {
+      "path": "src/app/dispatch/layout.js",
+      "uid": "7ab5c587ef7a3163fbe1e5af9c3978e6b0bf7f5a"
+    },
+    {
+      "path": "src/app/dispatch/page.js",
+      "uid": "4e4b2f3e4fa0cecb2e125662a9a580e946c418de"
+    },
+    {
+      "path": "src/app/energy/layout.js",
+      "uid": "1718ed3f1263a0fee307b41ff66459287ce86785"
+    },
+    {
+      "path": "src/app/energy/live/page.js",
+      "uid": "b74e2b4b43118646449deb6de4231c3ffd3ec3f0"
+    },
+    {
+      "path": "src/app/energy/monitoring.css",
+      "uid": "d55eecbebc1fcdc364b0dc3ac404f59197f269f8"
+    },
+    {
+      "path": "src/app/energy/page.js",
+      "uid": "d53605035287c84dce44972b2f57905f0b4a1a59"
+    },
+    {
+      "path": "src/app/engineering/engineering.css",
+      "uid": "c22e56a4f94ee1763e16aafa7b2846c04515b2de"
+    },
+    {
+      "path": "src/app/engineering/layout.js",
+      "uid": "9983c913fbf1e0396a6da01b987488b308db24d3"
+    },
+    {
+      "path": "src/app/engineering/page.js",
+      "uid": "cd2967abac22d06957e7f92f3e2e0d123f6f05eb"
+    },
+    {
+      "path": "src/app/error.js",
+      "uid": "2d0e422c02303cf9457ea71b0e54bc791c6c724e"
+    },
+    {
+      "path": "src/app/feedback-summary.js",
+      "uid": "ce870de8139078b4b0db2f139eb131bed956be5f"
+    },
+    {
+      "path": "src/app/feedback/layout.js",
+      "uid": "5de6eedc74eb52c44c5a441bebc9a7968a7ab2fc"
+    },
+    {
+      "path": "src/app/feedback/page.js",
+      "uid": "c90b7bd512049e937a801a5d25c015f4a9181f13"
+    },
+    {
+      "path": "src/app/generated-assets.json",
+      "uid": "febb97e3a26f802a60906aa4a305668fc8735bfc"
+    },
+    {
+      "path": "src/app/hash-bridge.js",
+      "uid": "ce6c373425cbac899f08acd744c5876164036f28"
+    },
+    {
+      "path": "src/app/home.css",
+      "uid": "0e2e872b779d7d027e1b994a50ded1cf8bf6b861"
+    },
+    {
+      "path": "src/app/install-app.js",
+      "uid": "4e064ec1c476686648521973c1dc791704c8fcf3"
+    },
+    {
+      "path": "src/app/layout.js",
+      "uid": "4c32118687aa4cc191f2c6940e3590b4e86b0df7"
+    },
+    {
+      "path": "src/app/legacy.js",
+      "uid": "8ee1813af7f1ba2c4725ee418db97d073860ac3c"
+    },
+    {
+      "path": "src/app/loading.js",
+      "uid": "8358a5e64a746c6de7b76fe3e9bdf67afa17de95"
+    },
+    {
+      "path": "src/app/maintenance/layout.js",
+      "uid": "3e83e473aa92968b84b0c63098cc570af4cd242e"
+    },
+    {
+      "path": "src/app/maintenance/maintenance.css",
+      "uid": "b63790a9db7cc91a42d03f456dfd0c41d382431f"
+    },
+    {
+      "path": "src/app/maintenance/page.js",
+      "uid": "2004272e4597e0a8ab98de0632e77a0d407eaad7"
+    },
+    {
+      "path": "src/app/manifest.js",
+      "uid": "696e730af8c69ca641f72984f678f05ab8a287d2"
+    },
+    {
+      "path": "src/app/marketing.css",
+      "uid": "aa94f0a674d4a64e8df6d2b2d2a612a8c4b22204"
+    },
+    {
+      "path": "src/app/marketplace/layout.js",
+      "uid": "0ddf3b2bc7c067ee2ddfedd6fd41a4f06e639cde"
+    },
+    {
+      "path": "src/app/marketplace/market.css",
+      "uid": "536ea78c3a3e0fd2d231075566325c285081f7d6"
+    },
+    {
+      "path": "src/app/marketplace/page.js",
+      "uid": "f87ecc7d9971405da7e4b8e9d6b351291e41aff1"
+    },
+    {
+      "path": "src/app/monitor-card.js",
+      "uid": "08f33bb7255e8ee2b56dc84c4057a1459e6f113a"
+    },
+    {
+      "path": "src/app/monitor-promo.css",
+      "uid": "553adbe9c50d956ef8fa15ee053f94b235490deb"
+    },
+    {
+      "path": "src/app/neo-v2.css",
+      "uid": "d615c53cf7cb365e3851ae7c2580f93e9865a13f"
+    },
+    {
+      "path": "src/app/network.css",
+      "uid": "21a712069784e79d5dbd56f2629b59cb469d5cdd"
+    },
+    {
+      "path": "src/app/neumorphism.css",
+      "uid": "13c347debf76853e41233e3b5be6781970b60740"
+    },
+    {
+      "path": "src/app/not-found.js",
+      "uid": "9cf515b96b81940a52c72d0fd8139ab9f4f9a2ec"
+    },
+    {
+      "path": "src/app/operations.css",
+      "uid": "e6bc7ed0390d937400a87883056f93992ff97608"
+    },
+    {
+      "path": "src/app/operations/layout.js",
+      "uid": "e0e697f4ec37f5f6fddc6858d0794f878d371ea7"
+    },
+    {
+      "path": "src/app/operations/page.js",
+      "uid": "dbead0c0373f6226b2a9c3f4ff63ae490dd2bc1d"
+    },
+    {
+      "path": "src/app/page.js",
+      "uid": "3c97b88fb410fa47715828e01818539bed9b2f9c"
+    },
+    {
+      "path": "src/app/partner.css",
+      "uid": "d077b75da02b83f29017c83f1825217172b6ea37"
+    },
+    {
+      "path": "src/app/partners/layout.js",
+      "uid": "669c4e79f9737c164a1d171c85d5c95691696fd2"
+    },
+    {
+      "path": "src/app/partners/page.js",
+      "uid": "3f239cda4c36460e798388fac6c6f24341a6e54b"
+    },
+    {
+      "path": "src/app/payments/buyer.js",
+      "uid": "38835ed654a7ba1480d5c6ed5a349e6639e61618"
+    },
+    {
+      "path": "src/app/payments/layout.js",
+      "uid": "e9ed7323163a1538d951716c89d0e6c47dc0b004"
+    },
+    {
+      "path": "src/app/payments/page.js",
+      "uid": "f788e37ebdff2b60cc76bf5ba328c48cdf284c80"
+    },
+    {
+      "path": "src/app/payments/qr.js",
+      "uid": "48faafad53e2f7fdf0c9d73ef85ca0e0e6b69544"
+    },
+    {
+      "path": "src/app/payments/settings/page.js",
+      "uid": "8effc1dc5f9302ffd045968b514a0683cb05594f"
+    },
+    {
+      "path": "src/app/payments/upi.css",
+      "uid": "c3a0963484c4071bd648535512c226995a930188"
+    },
+    {
+      "path": "src/app/photo.js",
+      "uid": "9ae1ff75968bf3a9248adeb8d641441fbe7b9757"
+    },
+    {
+      "path": "src/app/planner.css",
+      "uid": "9c619bcbca5c5a673b40e26515a484da59ac9310"
+    },
+    {
+      "path": "src/app/premium-ui.css",
+      "uid": "31b16393b4026a216dd326e9d4affaa107ba4a74"
+    },
+    {
+      "path": "src/app/projects/layout.js",
+      "uid": "ee63cd0dddccfff30b5e560312753c95e68370e2"
+    },
+    {
+      "path": "src/app/projects/page.js",
+      "uid": "0d21171e683aae05c9befcd7e9ed5304683cf409"
+    },
+    {
+      "path": "src/app/projects/projects.css",
+      "uid": "362aae1a65d8ffbe97fd31be8adf637e6ee46de2"
+    },
+    {
+      "path": "src/app/proposals/layout.js",
+      "uid": "c33130c3ec7bdba8c03e7792e3f983b4a8950c29"
+    },
+    {
+      "path": "src/app/proposals/page.js",
+      "uid": "fdc25a3ac17d90a983c9ec398af649048ab59f04"
+    },
+    {
+      "path": "src/app/proposals/proposal.css",
+      "uid": "89b66e42df8bdae58a6d1b3034cb73c6d0adb2cf"
+    },
+    {
+      "path": "src/app/public-footer.js",
+      "uid": "d77b29c689aa5222df75d15655acc1532c867706"
+    },
+    {
+      "path": "src/app/public-shell.css",
+      "uid": "29d074e1cb3ba1ed13205649a73b5394bf73a976"
+    },
+    {
+      "path": "src/app/pwa-icon/[size]/route.js",
+      "uid": "c9ea0e44824a13200bc8d45e48462fec70d1aba4"
+    },
+    {
+      "path": "src/app/quotes/page.js",
+      "uid": "4a7b5e596d882db00a329e02b0603946af71f00d"
+    },
+    {
+      "path": "src/app/release.css",
+      "uid": "73444c0c119762b9ce7a78f88ed13e471a9ab90a"
+    },
+    {
+      "path": "src/app/review-form.js",
+      "uid": "aa7ae85129910493e63618f1a8389b19bf850da4"
+    },
+    {
+      "path": "src/app/review-moderator.js",
+      "uid": "f16232355affacf005dfb4eeab462dd901128e72"
+    },
+    {
+      "path": "src/app/reviews/layout.js",
+      "uid": "4982b11459269e4254df152d0ecdc86731a52f9a"
+    },
+    {
+      "path": "src/app/reviews/page.js",
+      "uid": "cea4f0b9d459b4087639117454cfa0f637e105db"
+    },
+    {
+      "path": "src/app/role-entry.js",
+      "uid": "76734a47e914c919690b59390d1b95ec946d426d"
+    },
+    {
+      "path": "src/app/roles.css",
+      "uid": "ddb9364bf94f5b08a02cc9495e9299c4615007e5"
+    },
+    {
+      "path": "src/app/roles/layout.js",
+      "uid": "47c45ba866638efed199505f6495dd87f7100050"
+    },
+    {
+      "path": "src/app/roles/page.js",
+      "uid": "b4f2654581dc5cb7b2bf5b36871291c78d7da0f0"
+    },
+    {
+      "path": "src/app/route-guide.js",
+      "uid": "2e884c01dd15dacaac83c4912020a3c1e875fa16"
+    },
+    {
+      "path": "src/app/seller/layout.js",
+      "uid": "dea530704fcd351cac6d7fe95a718c28a4efb03c"
+    },
+    {
+      "path": "src/app/seller/page.js",
+      "uid": "8e07202b6996f3e4fe80558d9e6e849da7b02f87"
+    },
+    {
+      "path": "src/app/seller/seller-guide.js",
+      "uid": "115a7fd63399700b08e29f6b588bbb02ea379b06"
+    },
+    {
+      "path": "src/app/solar-brand.css",
+      "uid": "5b74192b4ac638344b03b6e9b6c4beaa0feda26d"
+    },
+    {
+      "path": "src/app/start/layout.js",
+      "uid": "58ae00f6b8c10802aeeba765d1d8ce9b7ee396f5"
+    },
+    {
+      "path": "src/app/start/page.js",
+      "uid": "45161d893faf1876f670b4870db8b948f5fba2ce"
+    },
+    {
+      "path": "src/app/start/smart.css",
+      "uid": "8bffdb4fbba9f2f3c07eca5879aaf958ad269a3b"
+    },
+    {
+      "path": "src/app/studio/layout.js",
+      "uid": "94326e3334635c3f331977979838b0dbd98e7dfd"
+    },
+    {
+      "path": "src/app/studio/page.js",
+      "uid": "934ee6fdfae2f65d6884aee17620c6c1dff54f2e"
+    },
+    {
+      "path": "src/app/studio/preview.js",
+      "uid": "941be8e0295ea141e34d6319c057b8d760dadd65"
+    },
+    {
+      "path": "src/app/studio/studio.css",
+      "uid": "af943334c92040bd78306aeb86ea61409c39fe37"
+    },
+    {
+      "path": "src/app/style.css",
+      "uid": "9b19cd33b7197db337bed4af5a6a7693937d14dc"
+    },
+    {
+      "path": "src/app/sunpath/layout.js",
+      "uid": "523ace3df50187fbd61004cf58117db7d59dda0c"
+    },
+    {
+      "path": "src/app/sunpath/page.js",
+      "uid": "00d5272c8ead0aac3c40bcd7c6bd07b11142756e"
+    },
+    {
+      "path": "src/app/suppliers/layout.js",
+      "uid": "e5eed058a58bb13f9883dd08231677c95c651e0d"
+    },
+    {
+      "path": "src/app/suppliers/page.js",
+      "uid": "bcc7aefb1b0660acdb754d3ce8806ab8279dacca"
+    },
+    {
+      "path": "src/app/suppliers/suppliers.css",
+      "uid": "6a2df83ba1912428796a64d02990b8029a6e2bd2"
+    },
+    {
+      "path": "src/app/support/layout.js",
+      "uid": "cfdfc7c0d7db6f5079a31b6eb1d25d8f6fa2f651"
+    },
+    {
+      "path": "src/app/support/page.js",
+      "uid": "ad2e41e5f537efd1705fe9d8ad4daf268027e2ef"
+    },
+    {
+      "path": "src/app/team/layout.js",
+      "uid": "5a51557b37755ef5a5f800f2670a3cfd0bd625c2"
+    },
+    {
+      "path": "src/app/team/page.js",
+      "uid": "f446e7761fbc21a233f30442244a55035f39b086"
+    },
+    {
+      "path": "src/app/typography.css",
+      "uid": "ecea1bbc4e39efe6fa733138ab27cd1663e532bb"
+    },
+    {
+      "path": "src/app/workspace/page.js",
+      "uid": "838ce7b1b54cb2b9508e0edab344e1aa20e1b2d1"
+    },
+    {
+      "path": "src/assets/cleaning-v2.part0",
+      "uid": "9b7df600c81f06fbaacdd3dc6133ad3765ccf424"
+    },
+    {
+      "path": "src/assets/cleaning-v2.part1",
+      "uid": "a61cb60d151908cf99757192c59d9c190202ef5f"
+    },
+    {
+      "path": "src/assets/cleaning-v2.part2",
+      "uid": "7c6bf83c332d9014aa458b3c3a0c6c7ae8bf6478"
+    },
+    {
+      "path": "src/lib/auth-link.mjs",
+      "uid": "9656bd1f432a1c63547a498944ec6ff487b8a624"
+    },
+    {
+      "path": "src/lib/care-diagnostics.mjs",
+      "uid": "bfb325acc754a65d4cf2cb79aae13570b6c38a08"
+    },
+    {
+      "path": "src/lib/catalog-snapshot.json",
+      "uid": "c6e24ff72deb6726512d6be5aef1d8df3c24df9c"
+    },
+    {
+      "path": "src/lib/continuity.mjs",
+      "uid": "4f6cdc4d33aa91c3b34374cbc4a26426858abe98"
+    },
+    {
+      "path": "src/lib/customer-booking.mjs",
+      "uid": "ed6d0db955733124592c0ddb2d90e4b58776f9d7"
+    },
+    {
+      "path": "src/lib/electrical.mjs",
+      "uid": "c4002c41e602a1547d6a90c3a0bef562f2d6ba01"
+    },
+    {
+      "path": "src/lib/feedback-display.mjs",
+      "uid": "33e365da3b21342db0aa47d07b3fe6f363152cd2"
+    },
+    {
+      "path": "src/lib/footer-layout.mjs",
+      "uid": "db8456e89d18aaa76cd31aadf16701c45ac401e7"
+    },
+    {
+      "path": "src/lib/forecast.js",
+      "uid": "aa2d8ca886a8b0636725cd3b8a09ffb429bdfaf5"
+    },
+    {
+      "path": "src/lib/monitoring.mjs",
+      "uid": "68b1a4a7e5eab766ce57c7986af8cd39daca82e4"
+    },
+    {
+      "path": "src/lib/proposal.mjs",
+      "uid": "eab481afc6e91e85952709137acbe55828cb58c0"
+    },
+    {
+      "path": "src/lib/public-shell.mjs",
+      "uid": "82069babf2383ca5c7d7e6ad343d81a83e026b71"
+    },
+    {
+      "path": "src/lib/seller-metrics.mjs",
+      "uid": "1bf333393245c6858efab2323d23a4f38192dec6"
+    },
+    {
+      "path": "src/lib/smart-calculator.mjs",
+      "uid": "347608b6d903a1810636500baf8583b83b885eb6"
+    },
+    {
+      "path": "src/lib/solar.js",
+      "uid": "6f11cbf0d2a4586252cf6a620aa68613cac31de9"
+    },
+    {
+      "path": "src/lib/studio.mjs",
+      "uid": "5a09bc80715e954cfc4c34f8556cb14e4ef92397"
+    },
+    {
+      "path": "src/lib/sunpath.mjs",
+      "uid": "d2dda78cfbc8da2f779ae9960f4d64ca48302fec"
+    },
+    {
+      "path": "src/lib/upi.mjs",
+      "uid": "53757d73747ee246f11ba12c314d7fba55a3a1f9"
+    },
+    {
+      "path": "src/next.config.mjs",
+      "uid": "2b638d18e5aa435dcb985e900c989993f7088928"
+    },
+    {
+      "path": "src/package.json",
+      "uid": "9b3ed36db195b3cd850b716d60e885b25ef21ae6"
+    },
+    {
+      "path": "src/public/brand-mark-v3.svg",
+      "uid": "28b710211618a844fc981e158c6d591ef50ca583"
+    },
+    {
+      "path": "src/public/icon.svg",
+      "uid": "28b710211618a844fc981e158c6d591ef50ca583"
+    },
+    {
+      "path": "src/public/images/commercial.webp",
+      "uid": "3aeec2d593abd05816cfc4d38e45f4c074d1540f"
+    },
+    {
+      "path": "src/public/images/installation.webp",
+      "uid": "14c79c552b800b967820e3cac54fe523c3fdff43"
+    },
+    {
+      "path": "src/public/images/manifest.json",
+      "uid": "963ed72ec3658f6692dec8d418a68fd3ce4a88ef"
+    },
+    {
+      "path": "src/public/images/residential.webp",
+      "uid": "f557ff32f6d40852e2a3692c43da97971980dcba"
+    },
+    {
+      "path": "src/public/images/solar-cleaning.webp",
+      "uid": "743c3b5a207999369777b388991f2d24d0faa4e2"
+    },
+    {
+      "path": "src/public/offline.html",
+      "uid": "0d9669f231f51225138371138fc36fe8e6d57ce0"
+    },
+    {
+      "path": "src/public/solar-roof.svg",
+      "uid": "63c82b68d841bd8dc092346dbae227ce6b7b0a84"
+    },
+    {
+      "path": "src/public/sw.js",
+      "uid": "9900b528a76be10063bbc9ac72b086f23d75d7f5"
+    },
+    {
+      "path": "src/scripts/admin-entry.mjs",
+      "uid": "8a216de1d9065c31c9754fdf6c1b4403c6c7d694"
+    },
+    {
+      "path": "src/scripts/auth-link.test.mjs",
+      "uid": "b890834c14d17e6a6f894a582514414d5c167551"
+    },
+    {
+      "path": "src/scripts/brand-assets.mjs",
+      "uid": "ec91f34694f52f3c5319ff97766ed016f84f2385"
+    },
+    {
+      "path": "src/scripts/brand-css.mjs",
+      "uid": "1da569d6b2f98d5db202fed8b187c6261f986a52"
+    },
+    {
+      "path": "src/scripts/cleaning-entry.mjs",
+      "uid": "5d3a614d2eaa795c3c1d0fa9bde0c60d492a79f5"
+    },
+    {
+      "path": "src/scripts/cleaning.test.mjs",
+      "uid": "37775a238dd168ce1d1142ed520d0762363f2f66"
+    },
+    {
+      "path": "src/scripts/continuity-entry.mjs",
+      "uid": "5f7c9c4565b3a741c03e60d29e7b9f6b5adb811a"
+    },
+    {
+      "path": "src/scripts/continuity.test.mjs",
+      "uid": "82c41d24a6d1b31277a95a08f8be4c2a45a04c6a"
+    },
+    {
+      "path": "src/scripts/customer-entry.mjs",
+      "uid": "0750de223b5337bbc1eee2a10c43cf72ad2b185d"
+    },
+    {
+      "path": "src/scripts/feedback-display.test.mjs",
+      "uid": "503516ea261ad3c8fe43e4804a5dcbc21a948b14"
+    },
+    {
+      "path": "src/scripts/footer-layout.test.mjs",
+      "uid": "bd95143d2d3c76933d03e6d4266623bee99a57ac"
+    },
+    {
+      "path": "src/scripts/monitor-entry.mjs",
+      "uid": "fca9110048171bd78f00eade33ba21b8d9fd0a04"
+    },
+    {
+      "path": "src/scripts/monitoring.test.mjs",
+      "uid": "94f135500844e2cfc10e2aeba3db38c5c94c3ec9"
+    },
+    {
+      "path": "src/scripts/network-entry.mjs",
+      "uid": "3e2d992c7e3cc48fc7f1d0433ff0c85eaf079903"
+    },
+    {
+      "path": "src/scripts/premium-refresh.mjs",
+      "uid": "dc04b9fba69f1d1bdeaa93d976fad471e4c929c5"
+    },
+    {
+      "path": "src/scripts/prepare-fonts.mjs",
+      "uid": "b1915dfc3031873116ee2b27ff6267ee4ff32fe3"
+    },
+    {
+      "path": "src/scripts/public-shell.test.mjs",
+      "uid": "30433037861099c8791560b9ed4aca47b54b50f4"
+    },
+    {
+      "path": "src/scripts/regression.test.mjs",
+      "uid": "bc80c8ac6094a3af0e07be97ca6dd268436a40df"
+    },
+    {
+      "path": "src/scripts/roles-entry.mjs",
+      "uid": "c76b899dd5aa54a5e462a925f212303a60713866"
+    },
+    {
+      "path": "src/scripts/seller-metrics.test.mjs",
+      "uid": "f9962d62fe7d71dc7f0c9920a07b9a10a94ae38b"
+    },
+    {
+      "path": "src/scripts/service-desk.mjs",
+      "uid": "fc052974a434a1407560103230494e272fabc09a"
+    },
+    {
+      "path": "src/scripts/smoke.mjs",
+      "uid": "058a76952100f21a397d2369e7eeb0071c2f3d71"
+    },
+    {
+      "path": "src/scripts/upi.test.mjs",
+      "uid": "80c2dfe824f7b4f62dabbcaf6c3051c996a0d4f6"
+    },
+    {
+      "path": "src/scripts/verify-cleaning-image.mjs",
+      "uid": "37ed7694df619e2605d801343a76fb4f442cc76b"
+    },
+    {
+      "path": "src/scripts/verify-images.mjs",
+      "uid": "61f066c8bfe5590fe7480bc84b12eddc1acd0ea7"
+    },
+    {
+      "path": "src/supabase/templates/README.md",
+      "uid": "5594230ed2ba3c8fac6ae6d3024ce5f5f5e30a9a"
+    },
+    {
+      "path": "src/supabase/templates/confirmation.html",
+      "uid": "205dcb60ea1a36a5870c7c3a20173d089e29d453"
+    },
+    {
+      "path": "src/supabase/templates/recovery.html",
+      "uid": "56e25a68228ab9d517b900ce320912168c4f2a5a"
+    },
+    {
+      "path": "out/index",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_global-error",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_global-error.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_global-error.segments/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_global-error.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/account",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/account.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/account.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/account.segments/account/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin.segments/admin/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/bookings",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/bookings.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/bookings.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/bookings.segments/admin/bookings/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/branding",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/branding.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/branding.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/branding.segments/admin/branding/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/commerce",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/commerce.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/commerce.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/commerce.segments/admin/commerce/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/dealer-feedback",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/dealer-feedback.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/dealer-feedback.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/dealer-feedback.segments/admin/dealer-feedback/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/feedback",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/feedback.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/feedback.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/feedback.segments/admin/feedback/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/media",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/media.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/media.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/media.segments/admin/media/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/roles",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/roles.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/roles.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/roles.segments/admin/roles/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/service-desk",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/service-desk.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/service-desk.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/service-desk.segments/admin/service-desk/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/theme",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/theme.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/theme.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/admin/theme.segments/admin/theme/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/assistance",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/assistance.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/assistance.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/assistance.segments/assistance/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/auth/confirm",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/auth/confirm.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/auth/confirm.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/auth/confirm.segments/auth/confirm/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/care",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/care.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/care.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/care.segments/care/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/checkout",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/checkout.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/checkout.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/checkout.segments/checkout/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/cleaning",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/cleaning.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/cleaning.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/cleaning.segments/cleaning/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/credits",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/credits.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/credits.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/credits.segments/credits/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/customer",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/customer.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/customer.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/customer.segments/customer/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dealer-feedback",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dealer-feedback.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dealer-feedback.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dealer-feedback.segments/dealer-feedback/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/discover",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/discover.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/discover.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/discover.segments/discover/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dispatch",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dispatch.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dispatch.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/dispatch.segments/dispatch/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy.segments/energy/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy/live",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy/live.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy/live.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/energy/live.segments/energy/live/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/engineering",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/engineering.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/engineering.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/engineering.segments/engineering/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/feedback",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/feedback.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/feedback.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/feedback.segments/feedback/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/index.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/index.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/index.segments/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/maintenance",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/maintenance.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/maintenance.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/maintenance.segments/maintenance/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/marketplace",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/marketplace.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/marketplace.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/marketplace.segments/marketplace/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/operations",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/operations.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/operations.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/operations.segments/operations/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/partners",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/partners.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/partners.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/partners.segments/partners/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments.segments/payments/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments/settings",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments/settings.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments/settings.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/payments/settings.segments/payments/settings/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/projects",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/projects.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/projects.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/projects.segments/projects/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/proposals",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/proposals.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/proposals.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/proposals.segments/proposals/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/quotes",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/quotes.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/quotes.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/quotes.segments/quotes/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/reviews",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/reviews.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/reviews.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/reviews.segments/reviews/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/roles",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/roles.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/roles.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/roles.segments/roles/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/seller",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/seller.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/seller.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/seller.segments/seller/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/start",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/start.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/start.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/start.segments/start/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/studio",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/studio.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/studio.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/studio.segments/studio/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/sunpath",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/sunpath.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/sunpath.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/sunpath.segments/sunpath/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/suppliers",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/suppliers.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/suppliers.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/suppliers.segments/suppliers/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/support",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/support.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/support.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/support.segments/support/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/team",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/team.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/team.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/team.segments/team/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/workspace",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/workspace.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/workspace.segments/_tree.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/workspace.segments/workspace/__PAGE__.segment.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_not-found",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/_not-found.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-edbf1ce5173c61fb40f8f0f284762234b2",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/generation",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/generation.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/health",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/health.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/media/[slot]",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/media/[slot].rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/telemetry",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/api/telemetry.rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/pwa-icon/[size]",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    },
+    {
+      "path": "out/pwa-icon/[size].rsc",
+      "uid": "team_jjcuOvfhQsFSt1A9xTbVlETm-5fb61a1c0fd3a176c93fa0d0891d2a5edc",
+      "type": "lambda"
+    }
+  ]
+}
