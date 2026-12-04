@@ -1,21 +1,23 @@
 {
   "deployment": "dpl_5QLDKd5PJ2VB3Yj4sXr6SnJFhruP",
   "expected": 216,
-  "present": 79,
-  "newly_recovered": 10,
-  "missing": 137,
+  "present": 91,
+  "newly_recovered": 12,
+  "missing": 125,
   "complete": false,
   "source_files_newly_verified": [
-    "app/pwa-icon/[size]/route.js",
-    "lib/solar.js",
-    "lib/electrical.mjs",
-    "lib/sunpath.mjs",
-    "app/hash-bridge.js",
-    "app/cleaning-card.js",
-    "app/seller/seller-guide.js",
-    "app/payments/qr.js",
-    "public/offline.html",
-    "public/sw.js"
+    "app/monitor-promo.css",
+    "supabase/templates/README.md",
+    "supabase/templates/confirmation.html",
+    "supabase/templates/recovery.html",
+    "app/customer-contact.js",
+    "scripts/continuity.test.mjs",
+    "scripts/monitoring.test.mjs",
+    "scripts/prepare-fonts.mjs",
+    "scripts/smoke.mjs",
+    "scripts/brand-assets.mjs",
+    "scripts/brand-css.mjs",
+    "scripts/customer-entry.mjs"
   ],
   "missing_source_files": [
     {
@@ -143,10 +145,6 @@
       "sha1": "bdf6c88044280e57a4a721e840ccb1d32f9635d9"
     },
     {
-      "path": "app/customer-contact.js",
-      "sha1": "36e6e38d266cd289b7bf3ec03f06fc1e6e44c140"
-    },
-    {
       "path": "app/customer-experience.css",
       "sha1": "cd70fbcbd75fad5e5a934e605c1828ee0f13ee2e"
     },
@@ -253,10 +251,6 @@
     {
       "path": "app/marketplace/page.js",
       "sha1": "f87ecc7d9971405da7e4b8e9d6b351291e41aff1"
-    },
-    {
-      "path": "app/monitor-promo.css",
-      "sha1": "553adbe9c50d956ef8fa15ee053f94b235490deb"
     },
     {
       "path": "app/neo-v2.css",
@@ -499,14 +493,6 @@
       "sha1": "8a216de1d9065c31c9754fdf6c1b4403c6c7d694"
     },
     {
-      "path": "scripts/brand-assets.mjs",
-      "sha1": "ec91f34694f52f3c5319ff97766ed016f84f2385"
-    },
-    {
-      "path": "scripts/brand-css.mjs",
-      "sha1": "1da569d6b2f98d5db202fed8b187c6261f986a52"
-    },
-    {
       "path": "scripts/cleaning-entry.mjs",
       "sha1": "5d3a614d2eaa795c3c1d0fa9bde0c60d492a79f5"
     },
@@ -515,20 +501,8 @@
       "sha1": "5f7c9c4565b3a741c03e60d29e7b9f6b5adb811a"
     },
     {
-      "path": "scripts/continuity.test.mjs",
-      "sha1": "82c41d24a6d1b31277a95a08f8be4c2a45a04c6a"
-    },
-    {
-      "path": "scripts/customer-entry.mjs",
-      "sha1": "0750de223b5337bbc1eee2a10c43cf72ad2b185d"
-    },
-    {
       "path": "scripts/monitor-entry.mjs",
       "sha1": "fca9110048171bd78f00eade33ba21b8d9fd0a04"
-    },
-    {
-      "path": "scripts/monitoring.test.mjs",
-      "sha1": "94f135500844e2cfc10e2aeba3db38c5c94c3ec9"
     },
     {
       "path": "scripts/network-entry.mjs",
@@ -539,33 +513,13 @@
       "sha1": "dc04b9fba69f1d1bdeaa93d976fad471e4c929c5"
     },
     {
-      "path": "scripts/prepare-fonts.mjs",
-      "sha1": "b1915dfc3031873116ee2b27ff6267ee4ff32fe3"
-    },
-    {
       "path": "scripts/regression.test.mjs",
       "sha1": "bc80c8ac6094a3af0e07be97ca6dd268436a40df"
     },
     {
       "path": "scripts/service-desk.mjs",
       "sha1": "fc052974a434a1407560103230494e272fabc09a"
-    },
-    {
-      "path": "scripts/smoke.mjs",
-      "sha1": "058a76952100f21a397d2369e7eeb0071c2f3d71"
-    },
-    {
-      "path": "supabase/templates/README.md",
-      "sha1": "5594230ed2ba3c8fac6ae6d3024ce5f5f5e30a9a"
-    },
-    {
-      "path": "supabase/templates/confirmation.html",
-      "sha1": "205dcb60ea1a36a5870c7c3a20173d089e29d453"
-    },
-    {
-      "path": "supabase/templates/recovery.html",
-      "sha1": "56e25a68228ab9d517b900ce320912168c4f2a5a"
     }
   ],
-  "blocker": "Vercel connector truncates larger files; raw authenticated export and source review required. Do not merge or deploy."
+  "release_gate": "Blocked: untruncated raw export, secret review, reviewed database migrations, exact dependencies and build/testing required. Existing main, production and DB unchanged."
 }
