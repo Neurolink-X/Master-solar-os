@@ -1,30 +1,21 @@
 {
   "deployment": "dpl_5QLDKd5PJ2VB3Yj4sXr6SnJFhruP",
   "expected": 216,
-  "present": 69,
-  "newly_recovered": 19,
-  "missing": 147,
+  "present": 79,
+  "newly_recovered": 10,
+  "missing": 137,
   "complete": false,
   "source_files_newly_verified": [
-    "README.md",
-    "app/admin/admin-nav.js",
-    "app/api/generation/route.js",
-    "app/api/health/route.js",
-    "app/continuity-status.js",
-    "app/credits/page.js",
-    "app/dealer-feedback/page.js",
-    "app/error.js",
-    "app/generated-assets.json",
-    "app/photo.js",
-    "lib/public-shell.mjs",
-    "lib/seller-metrics.mjs",
-    "public/brand-mark-v3.svg",
-    "public/images/manifest.json",
-    "scripts/footer-layout.test.mjs",
-    "scripts/public-shell.test.mjs",
-    "scripts/seller-metrics.test.mjs",
-    "scripts/verify-cleaning-image.mjs",
-    "scripts/verify-images.mjs"
+    "app/pwa-icon/[size]/route.js",
+    "lib/solar.js",
+    "lib/electrical.mjs",
+    "lib/sunpath.mjs",
+    "app/hash-bridge.js",
+    "app/cleaning-card.js",
+    "app/seller/seller-guide.js",
+    "app/payments/qr.js",
+    "public/offline.html",
+    "public/sw.js"
   ],
   "missing_source_files": [
     {
@@ -132,10 +123,6 @@
       "sha1": "2e5025ca2e37e2ddf9e1e44700b54ff55c2aba58"
     },
     {
-      "path": "app/cleaning-card.js",
-      "sha1": "408839057f47c890e95010ae0d3239cc7b8060a8"
-    },
-    {
       "path": "app/cleaning.css",
       "sha1": "151d65aafe61d2ecff0973ef46f41f77f18eb807"
     },
@@ -232,10 +219,6 @@
       "sha1": "c90b7bd512049e937a801a5d25c015f4a9181f13"
     },
     {
-      "path": "app/hash-bridge.js",
-      "sha1": "ce6c373425cbac899f08acd744c5876164036f28"
-    },
-    {
       "path": "app/home.css",
       "sha1": "0e2e872b779d7d027e1b994a50ded1cf8bf6b861"
     },
@@ -316,10 +299,6 @@
       "sha1": "f788e37ebdff2b60cc76bf5ba328c48cdf284c80"
     },
     {
-      "path": "app/payments/qr.js",
-      "sha1": "48faafad53e2f7fdf0c9d73ef85ca0e0e6b69544"
-    },
-    {
       "path": "app/payments/settings/page.js",
       "sha1": "8effc1dc5f9302ffd045968b514a0683cb05594f"
     },
@@ -360,10 +339,6 @@
       "sha1": "29d074e1cb3ba1ed13205649a73b5394bf73a976"
     },
     {
-      "path": "app/pwa-icon/[size]/route.js",
-      "sha1": "c9ea0e44824a13200bc8d45e48462fec70d1aba4"
-    },
-    {
       "path": "app/quotes/page.js",
       "sha1": "4a7b5e596d882db00a329e02b0603946af71f00d"
     },
@@ -398,10 +373,6 @@
     {
       "path": "app/seller/page.js",
       "sha1": "8e07202b6996f3e4fe80558d9e6e849da7b02f87"
-    },
-    {
-      "path": "app/seller/seller-guide.js",
-      "sha1": "115a7fd63399700b08e29f6b588bbb02ea379b06"
     },
     {
       "path": "app/solar-brand.css",
@@ -484,10 +455,6 @@
       "sha1": "4f6cdc4d33aa91c3b34374cbc4a26426858abe98"
     },
     {
-      "path": "lib/electrical.mjs",
-      "sha1": "c4002c41e602a1547d6a90c3a0bef562f2d6ba01"
-    },
-    {
       "path": "lib/forecast.js",
       "sha1": "aa2d8ca886a8b0636725cd3b8a09ffb429bdfaf5"
     },
@@ -500,16 +467,8 @@
       "sha1": "347608b6d903a1810636500baf8583b83b885eb6"
     },
     {
-      "path": "lib/solar.js",
-      "sha1": "6f11cbf0d2a4586252cf6a620aa68613cac31de9"
-    },
-    {
       "path": "lib/studio.mjs",
       "sha1": "5a09bc80715e954cfc4c34f8556cb14e4ef92397"
-    },
-    {
-      "path": "lib/sunpath.mjs",
-      "sha1": "d2dda78cfbc8da2f779ae9960f4d64ca48302fec"
     },
     {
       "path": "package.json",
@@ -532,16 +491,8 @@
       "sha1": "743c3b5a207999369777b388991f2d24d0faa4e2"
     },
     {
-      "path": "public/offline.html",
-      "sha1": "0d9669f231f51225138371138fc36fe8e6d57ce0"
-    },
-    {
       "path": "public/solar-roof.svg",
       "sha1": "63c82b68d841bd8dc092346dbae227ce6b7b0a84"
-    },
-    {
-      "path": "public/sw.js",
-      "sha1": "9900b528a76be10063bbc9ac72b086f23d75d7f5"
     },
     {
       "path": "scripts/admin-entry.mjs",
@@ -616,9 +567,5 @@
       "sha1": "56e25a68228ab9d517b900ce320912168c4f2a5a"
     }
   ],
-  "limitations": [
-    "Large base64 responses explicitly truncated; package.json remains unavailable in full even when the path query is supplied.",
-    "Some files require sensitive-data review before public commit; one template file returned 404 by UID.",
-    "No complete source archive or saved workspace was located. Raw authenticated export not executed. No build, merge or deployment performed."
-  ]
+  "blocker": "Vercel connector truncates larger files; raw authenticated export and source review required. Do not merge or deploy."
 }
