@@ -1,0 +1,1 @@
+export const metadata={title:'Sun Path & Shadow Studio | Master Solar'};export default function Layout({children}){return children}
