@@ -1,0 +1,18 @@
+name: Recovery OAuth unit checks
+on:
+  push:
+    branches: [recovery/google-oauth-integration]
+  pull_request:
+    branches: [recovery/v0.4.20-verified-source]
+permissions:
+  contents: read
+jobs:
+  oauth-unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test recovery/patches/google-oauth/scripts/google-oauth.test.mjs
+      - run: node --check recovery/apply-google-oauth.mjs
